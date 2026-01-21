@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: quest_analytics
+    schema: intermediate
+    description: "Quest analytics data source"
+    tables:
+      - name: main_wcc
+        identifier: main_wcc_out_dalgo
+        description: "Main WCC user progress data"
